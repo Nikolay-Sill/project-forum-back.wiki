@@ -8,7 +8,7 @@
 
 Только модераторы и администраторы.
 
-<img width="1751" height="613" alt="image" src="https://github.com/user-attachments/assets/22b1619d-df67-41fe-9c54-786d3b8c0435" />
+<img width="1751" height="613" alt="image" src="https://github.com/user-attachments/assets/74794da7-2de2-4af2-ba80-1f8a9c244b36" />
 
 ### ❓ Как загрузить изображение или файл?
 
